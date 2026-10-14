@@ -34,7 +34,7 @@ Actualmente, mis proyectos se centran en la **automatización** y el **análisis
   </a>
 </p>
 
----
+--- 
 
 ### **Proyectos Destacados**
 
